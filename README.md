@@ -43,13 +43,4 @@
 
 ###
 
-## ☁️ Conquistas
-<!-- Seção de Cloud e Certificações -->
-<div align="left">
-  
-  <div>
-    <img src="img/badges/awsBadge_intructionCloudComputing.png" alt="Badge AWS Educate Introduction to Cloud 101" width="140">
-  </div>
 
-  <p><i style="color: gray;">Construindo soluções com AWS.</i></p>
-</div>

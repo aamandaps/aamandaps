@@ -35,7 +35,7 @@
 ###
 
 <div align="left">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aamandaps&layout=compact&hide_border=true&theme=dracula&title_color=D8BFD8" alt="Linguagens mais usadas" />
+  <img height="165" src="img/top-langs.svg" alt="Linguagens mais usadas" />
   <img height="165" src="img/gif/blackcat.gif" alt="Gatinho fofo" />
 </div>
 

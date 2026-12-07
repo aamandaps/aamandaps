@@ -43,7 +43,4 @@
 
 ###
 
-## 📍 Confira meu portifólio
-<a href="https://aamandaps.github.io/Portifolio_AmandaPS/">
-  <img height="360" src="img/portifolio.png"/>
-</a>
+

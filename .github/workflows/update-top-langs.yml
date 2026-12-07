@@ -2,7 +2,7 @@ name: Atualizar gráfico de linguagens
 
 on:
   schedule:
-    - cron: "0 3 * * *"
+    - cron: "17 4 * * *"
   workflow_dispatch:
 
 permissions:
@@ -21,6 +21,9 @@ jobs:
           python-version: "3.12"
 
       - name: Rodar script
+        env:
+          GITHUB_USERNAME: aamandaps
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/generate_top_langs.py
 
       - name: Salvar imagem gerada no repositório

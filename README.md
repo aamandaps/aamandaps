@@ -43,13 +43,7 @@
 
 ###
 
-## ☁️ Conquistas
-<!-- Seção de Cloud e Certificações -->
-<div align="left">
-  
-  <div>
-    <img src="img/badges/awsBadge_intructionCloudComputing.png" alt="Badge AWS Educate Introduction to Cloud 101" width="140">
-  </div>
-
-  <p><i style="color: gray;">Construindo soluções com AWS.</i></p>
-</div>
+## 📍 Confira meu portifólio
+<a href="https://aamandaps.github.io/Portifolio_AmandaPS/">
+  <img height="390" src="img/portifolio.png"/>
+</a>
